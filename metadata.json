@@ -1,0 +1,6 @@
+{
+  "name": "Creative Developer Portfolio",
+  "description": "An interactive, ultra-polished portfolio for a creative developer and designer with full screen motion physics, customized accent mapping, modular bento components, and real-time audio pads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
